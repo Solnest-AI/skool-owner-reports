@@ -1,0 +1,48 @@
+{
+  "company": {
+    "name": "Sample Hosts",
+    "footer": "Sample Hosts   |   Fictional example",
+    "contact": "Alex Sample",
+    "phone": "555-0100",
+    "email": "team@example.com"
+  },
+  "name": "Sample Lakeside Cabin",
+  "month": "March 2026",
+  "owners": "Jordan Sample",
+  "photo": "",
+  "book_pdf": "SampleLakesideCabin_March2026.pdf",
+  "owner_payout": 2131.66,
+  "revenue": 3315,
+  "reservations": 4,
+  "nights": 11,
+  "days_available": 31,
+  "channels": [
+    [
+      "Airbnb",
+      2
+    ],
+    [
+      "Vrbo",
+      1
+    ],
+    [
+      "Direct",
+      1
+    ]
+  ],
+  "perf_narrative": "Two of four stays came through Airbnb. One came directly to the property.",
+  "snapshot_note": "This example uses gross booking revenue before cleaning and expenses.",
+  "market_subtitle": "Fictional lake cabins, March 2026",
+  "market_narrative": "The cabin earned more per booked night than similar homes. It sold fewer nights.",
+  "market_legend": "Nearby cabins",
+  "market_perf": "Check weekday gaps before adjusting weekend rates.",
+  "occupancy_mkt": 42,
+  "adr_mkt": 275,
+  "revpar_mkt": 115.5,
+  "revenue_mkt": 3580.5,
+  "next30_occ": 40,
+  "next30_mkt": 45,
+  "rec_base": 270,
+  "top_night": 360,
+  "outlook_note": "Check the open weekday dates again next week. Keep the current weekend strategy until new bookings arrive."
+}

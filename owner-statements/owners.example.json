@@ -1,0 +1,23 @@
+{
+  "properties": [
+    {
+      "name": "Sample Lakeside Cabin",
+      "kind": "str",
+      "location": "Sampletown",
+      "owner_name": "Jordan Sample",
+      "owner_address": "456 Example Avenue\nSampletown",
+      "owner_email": "owner@example.com",
+      "mgmt_rate": 0.2
+    },
+    {
+      "name": "Sample Garden Suite",
+      "kind": "ltr",
+      "address": "789 Example Road, Sampletown",
+      "owner_name": "Jordan Sample",
+      "owner_address": "456 Example Avenue\nSampletown",
+      "owner_email": "owner@example.com",
+      "tenant_name": "A. Tenant",
+      "monthly_rent": 1800.0
+    }
+  ]
+}

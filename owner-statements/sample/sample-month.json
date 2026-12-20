@@ -1,0 +1,32 @@
+[
+  {
+    "property": "Sample Lakeside Cabin",
+    "month": "2026-03",
+    "location": "Sampletown",
+    "owner_name": "Jordan Sample",
+    "owner_address": "456 Example Avenue\nSampletown",
+    "mgmt_rate": 0.2,
+    "monthly_fee": 50.0,
+    "reservations": [
+      {"dates": "Mar 6 – 8", "nights": 2, "platform": "Airbnb", "code": "SAMPLE0001", "gross": 640.00, "cleaning": 120.00},
+      {"dates": "Mar 13 – 16", "nights": 3, "platform": "Vrbo", "code": "SAMPLE0002", "gross": 915.00, "cleaning": 120.00, "platform_tax": 73.20},
+      {"dates": "Mar 20 – 22", "nights": 2, "platform": "Direct", "code": "SAMPLE0003", "gross": 580.00, "cleaning": 120.00, "guest_tax": 46.40},
+      {"dates": "Mar 26 – 30", "nights": 4, "platform": "Airbnb", "code": "SAMPLE0004", "gross": 1180.00, "cleaning": 120.00}
+    ],
+    "expenses": [
+      {"description": "Replacement shower curtain and liner", "amount": 24.99},
+      {"description": "Coffee, paper towel and toilet paper restock", "amount": 61.35}
+    ]
+  },
+  {
+    "property": "Sample Garden Suite",
+    "month": "2026-03",
+    "kind": "ltr",
+    "address": "789 Example Road, Sampletown",
+    "owner_name": "Jordan Sample",
+    "owner_address": "456 Example Avenue\nSampletown",
+    "tenant_name": "A. Tenant",
+    "monthly_rent": 1800.00,
+    "extras": [{"description": "Internet", "amount": 60.00}]
+  }
+]

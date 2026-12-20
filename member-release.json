@@ -1,0 +1,153 @@
+{
+ "repo": "Solnest-AI/skool-owner-reports",
+ "slug": "owner-reports",
+ "version": "1.0.0",
+ "files": [
+  {
+   "path": ".gitignore",
+   "digest": "06c625fd77fd05622c28f841722dab3f94c09cd261de3e296b9aa5e41b81859f"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "digest": "46b5c7b2d7db34618be084d46694c8af3cac358069cd58f042a0c0c4de60561d"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "4fa9256fdd7be4ea5cea1a56012eb0d41d0acf19e458b1cffda8827761fe590e"
+  },
+  {
+   "path": "README.md",
+   "digest": "43f679d3406f457846d6a6345ba935daada1413016ae27555cae7c9bb35db2d3"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "f4f9c456fea788d316f5652a24130f523116e3bcda2a288d479db3c0b9e5051f"
+  },
+  {
+   "path": "UPDATE.md",
+   "digest": "e37bba9af854f7f2602f38b44987ef26d85a68cd141848dcbc2b7e193bbfd516"
+  },
+  {
+   "path": "VERSION",
+   "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  {
+   "path": "classroom.py",
+   "digest": "d7e44b061d60b15c04eaeaa8cce7cecd2d86f47b34b70b7e247c55e745d04973"
+  },
+  {
+   "path": "monthly.py",
+   "digest": "5604cb5cbf1ade2d3059806e0680c10c5721fa13aed9db88a6c2ec07d35d1386"
+  },
+  {
+   "path": "owner-statements/SKILL.md",
+   "digest": "2a681973afbd928efaf07512f015a25b8d0638cd3eede31bc312307779469436"
+  },
+  {
+   "path": "owner-statements/VERSION",
+   "digest": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+  },
+  {
+   "path": "owner-statements/fonts/CormorantGaramond-Light.ttf",
+   "digest": "c7b13a93a8f78e559ad0098ac305f8b06b88f3a5992a395553a2fd0b937a3ed0"
+  },
+  {
+   "path": "owner-statements/fonts/CormorantGaramond-LightItalic.ttf",
+   "digest": "a55ea280cfbd9d28a29e2f2741e6899a98bb4c274035a954523bef6e27b5acc8"
+  },
+  {
+   "path": "owner-statements/fonts/CormorantGaramond-Medium.ttf",
+   "digest": "4b2d7d5fcc72546a979f0cbac63d6bc7f0227d8e97ce649a7478fd046259f64e"
+  },
+  {
+   "path": "owner-statements/fonts/CormorantGaramond-Regular.ttf",
+   "digest": "83368030e5cf26459236b6ad0005558c31c57c9348c0f129cafbd455c93b7103"
+  },
+  {
+   "path": "owner-statements/fonts/InterTight-Medium.ttf",
+   "digest": "b299aeddd76553036ca9382ebefda294fbc8922cc22519b843b46114cb2af55d"
+  },
+  {
+   "path": "owner-statements/fonts/InterTight-Regular.ttf",
+   "digest": "e3ae698def655b4c7acb5abce56dff5cad6723522315b3f878886349da040b8b"
+  },
+  {
+   "path": "owner-statements/fonts/InterTight-SemiBold.ttf",
+   "digest": "0d72c7422cf889565b8afb665d4064e99b2de2b9e05f604f714c9de515ce7a1d"
+  },
+  {
+   "path": "owner-statements/fonts/OFL-CormorantGaramond.txt",
+   "digest": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+  },
+  {
+   "path": "owner-statements/fonts/OFL-InterTight.txt",
+   "digest": "50240ab035cf1b6b3307940235481d515c4b6de3ab1fa843dbe59e7892cb9d58"
+  },
+  {
+   "path": "owner-statements/owners.example.json",
+   "digest": "ef679d8defe29cbe74ef0620351563c36986b2105b1dd4394a6ce655e8eb1107"
+  },
+  {
+   "path": "owner-statements/sample/sample-month.json",
+   "digest": "6429ba345b792ddff24c538ec64f6332b4c5af155efd10a39b31b345cab2b4d8"
+  },
+  {
+   "path": "owner-statements/scripts/build_ltr_invoice.py",
+   "digest": "7cd4d92d0d2f906a2eaa81a00b50e48ad96c100c47cea76f5120d62e2a02e0e2"
+  },
+  {
+   "path": "owner-statements/scripts/build_statement.py",
+   "digest": "3f3f79f07c8d68486f954b2d97fb989a5953856fcf04e5d78db9f2d1a00dbacf"
+  },
+  {
+   "path": "owner-statements/scripts/make_statement.py",
+   "digest": "d7f938e17124bc4237138fd10ee34ab4727706034902344e3be7a6ac7a7084de"
+  },
+  {
+   "path": "owner-statements/scripts/settings.py",
+   "digest": "02ba9b8a37e28321dccd6a398653e2777e7c09a454e7ca873b0085d8759b22d7"
+  },
+  {
+   "path": "owner-statements/settings.example.json",
+   "digest": "3b3d4ec33b55f4fc9741c2206b9538c2b28b6381791e51b26bcfcc6b989b8666"
+  },
+  {
+   "path": "report.example.json",
+   "digest": "047f92c3db46c4ca92675e7664edcd9152b88ab7716f3978ffd95e5163e559a8"
+  },
+  {
+   "path": "requirements.lock",
+   "digest": "130260a9b4db9915b7f9ef60cb23c18e1c92eacff8b16337b585b912e708a299"
+  },
+  {
+   "path": "requirements.txt",
+   "digest": "acc665ef01911f2a55c9509f39c4babce915b46c106cf0b7974b1ba72cebe0ba"
+  },
+  {
+   "path": "scripts/solnest_autoupdate.py",
+   "digest": "687ad3374e4c6c78915cd3d7ea6d2f11434bb36f6b1bb63a61bd4e4293dbdec7"
+  },
+  {
+   "path": "setup_member.py",
+   "digest": "131049890748caf843bffe39998587acb089837b315982d25fd52f298b1e48eb"
+  }
+ ],
+ "backupFiles": [
+  {
+   "path": ".gitignore",
+   "digest": "cdbcae15105d6b781e620813c79c7e868740d4e9cc53ce6f5fcbbc12387adf4b"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "d59029a005a292b95e5848bb2c211b378132437cb511e0430f05389852418e3a"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "c57b0ee6ab142a7cad82b456dd02b5fd59bfa3664f445c8510470295b210038e"
+  },
+  {
+   "path": "owner-statements/SKILL.md",
+   "digest": "495167bf5261d5672f1a960dfa02367f4d012fce5945dc0f646f3da9a135fd6d"
+  }
+ ]
+}

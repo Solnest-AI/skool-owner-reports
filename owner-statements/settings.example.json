@@ -1,0 +1,22 @@
+{
+  "company": {
+    "name": "Your Company Name",
+    "address": "123 Example Street, Sampletown",
+    "email": "you@example.com",
+    "phone": "555-0100",
+    "website": "",
+    "tax_number_label": "",
+    "tax_number": ""
+  },
+  "currency_prefix": "",
+  "fee_tax_name": "Tax",
+  "fee_tax_rate": 0.0,
+  "default_mgmt_rate": 0.2,
+  "monthly_fee": 0.0,
+  "monthly_fee_label": "Technical & Reporting Fee",
+  "guest_tax_treatment": "withheld",
+  "ltr_mgmt_rate": 0.1,
+  "output_dir": "",
+  "next_invoice_no": 1001,
+  "colors": {}
+}
